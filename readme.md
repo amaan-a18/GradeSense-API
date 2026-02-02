@@ -100,6 +100,7 @@ Response:
 **POST /predict**
 
 URL: `http://127.0.0.1:8000/predict`
+
 ---
 
 ## 🧪 Testing Using Swagger UI
